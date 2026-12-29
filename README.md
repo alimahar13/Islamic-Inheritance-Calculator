@@ -2,12 +2,14 @@
 
 Estimate inheritance shares using the Sunni Hanafi method. See each person’s amount, the family’s share chart and a plain-language explanation of the split.
 
-**[Download for Windows](https://github.com/alimahar13/Islamic-Inheritance-Calculator/releases/download/v1.0.0/Islamic.Inheritance.Calculator.exe)** · **[Download for browser](https://github.com/alimahar13/Islamic-Inheritance-Calculator/releases/download/v1.0.0/index.html)** · [Release notes](https://github.com/alimahar13/Islamic-Inheritance-Calculator/releases/tag/v1.0.0)
+**[Download the calculator ZIP for Windows and browser](https://github.com/alimahar13/Islamic-Inheritance-Calculator/releases/download/v1.0.0/Islamic-Inheritance-Calculator-v1.0.0.zip)** · [Release notes](https://github.com/alimahar13/Islamic-Inheritance-Calculator/releases/tag/v1.0.0)
+
+Extract the ZIP first, then choose one of the two versions below.
 
 | Version | How to start |
 | --- | --- |
-| Windows | Double-click the downloaded EXE. It uses Microsoft Edge and is unsigned. |
-| Browser | Open the downloaded `index.html` in a modern browser. No other files are needed. |
+| Windows | Double-click the extracted EXE. It uses Microsoft Edge and is unsigned. |
+| Browser | Open the extracted `index.html` in a modern browser. No other files are needed. |
 
 Both versions work offline. The calculator does not save or transmit your entries.
 
